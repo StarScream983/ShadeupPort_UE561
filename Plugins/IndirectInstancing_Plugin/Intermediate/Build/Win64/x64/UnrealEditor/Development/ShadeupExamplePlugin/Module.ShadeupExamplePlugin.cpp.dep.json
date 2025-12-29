@@ -1,0 +1,15 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\projects\\rnd\\shadeupport_ue561\\plugins\\indirectinstancing_plugin\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\shadeupexampleplugin\\module.shadeupexampleplugin.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\projects\\rnd\\shadeupport_ue561\\intermediate\\build\\win64\\x64\\shadeupport_ue561editor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "d:\\projects\\rnd\\shadeupport_ue561\\plugins\\indirectinstancing_plugin\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\shadeupexampleplugin\\definitions.shadeupexampleplugin.h",
+            "d:\\projects\\rnd\\shadeupport_ue561\\plugins\\indirectinstancing_plugin\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\shadeupexampleplugin\\permoduleinline.gen.cpp",
+            "d:\\unreal_engines\\ue_5.6\\engine\\source\\runtime\\core\\public\\hal\\permoduleinline.inl"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

@@ -1,0 +1,37 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\projects\\rnd\\shadeupport_ue561\\plugins\\indirectinstancing_plugin\\source\\indirectinstancing\\private\\exampleindirectinstancing\\exampleindirectinstancingsceneproxy.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\projects\\rnd\\shadeupport_ue561\\intermediate\\build\\win64\\x64\\shadeupport_ue561editor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "d:\\projects\\rnd\\shadeupport_ue561\\plugins\\indirectinstancing_plugin\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\indirectinstancing\\definitions.indirectinstancing.h",
+            "d:\\projects\\rnd\\shadeupport_ue561\\plugins\\indirectinstancing_plugin\\source\\indirectinstancing\\private\\exampleindirectinstancing\\exampleindirectinstancingsceneproxy.h",
+            "d:\\unreal_engines\\ue_5.6\\engine\\source\\runtime\\engine\\public\\materials\\materialrenderproxy.h",
+            "d:\\unreal_engines\\ue_5.6\\engine\\source\\runtime\\rendercore\\public\\commonrenderresources.h",
+            "d:\\unreal_engines\\ue_5.6\\engine\\source\\runtime\\rendercore\\public\\shaderparameterstruct.h",
+            "d:\\unreal_engines\\ue_5.6\\engine\\source\\runtime\\rendercore\\public\\rendergraphresources.h",
+            "d:\\unreal_engines\\ue_5.6\\engine\\source\\runtime\\rhi\\public\\rhitransientresourceallocator.h",
+            "d:\\unreal_engines\\ue_5.6\\engine\\source\\runtime\\rendercore\\public\\rendergraphparameter.h",
+            "d:\\unreal_engines\\ue_5.6\\engine\\source\\runtime\\rendercore\\public\\rendergraphresources.inl",
+            "d:\\unreal_engines\\ue_5.6\\engine\\source\\runtime\\engine\\public\\enginemodule.h",
+            "d:\\unreal_engines\\ue_5.6\\engine\\source\\runtime\\rendercore\\public\\rendergraphbuilder.h",
+            "d:\\unreal_engines\\ue_5.6\\engine\\source\\runtime\\rendercore\\public\\rendergraphblackboard.h",
+            "d:\\unreal_engines\\ue_5.6\\engine\\source\\runtime\\core\\public\\misc\\generatedtypename.h",
+            "d:\\unreal_engines\\ue_5.6\\engine\\source\\runtime\\rendercore\\public\\rendergraphevent.h",
+            "d:\\unreal_engines\\ue_5.6\\engine\\source\\runtime\\rendercore\\public\\rendergraphevent.inl",
+            "d:\\unreal_engines\\ue_5.6\\engine\\source\\runtime\\rendercore\\public\\rendergraphpass.h",
+            "d:\\unreal_engines\\ue_5.6\\engine\\source\\runtime\\rendercore\\public\\rendergraphparameters.inl",
+            "d:\\unreal_engines\\ue_5.6\\engine\\source\\runtime\\rendercore\\public\\rendergraphtrace.h",
+            "d:\\unreal_engines\\ue_5.6\\engine\\source\\runtime\\rendercore\\public\\rendergraphvalidation.h",
+            "d:\\unreal_engines\\ue_5.6\\engine\\source\\runtime\\core\\public\\experimental\\containers\\robinhoodhashtable.h",
+            "d:\\unreal_engines\\ue_5.6\\engine\\source\\runtime\\rendercore\\public\\rendergraphbuilder.inl",
+            "d:\\unreal_engines\\ue_5.6\\engine\\source\\runtime\\rendercore\\public\\rendergraphutils.h",
+            "d:\\projects\\rnd\\shadeupport_ue561\\plugins\\indirectinstancing_plugin\\source\\indirectinstancing\\public\\exampleindirectinstancing\\exampleindirectinstancingcomponent.h",
+            "d:\\projects\\rnd\\shadeupport_ue561\\plugins\\indirectinstancing_plugin\\intermediate\\build\\win64\\unrealeditor\\inc\\indirectinstancing\\uht\\exampleindirectinstancingcomponent.generated.h",
+            "d:\\projects\\rnd\\shadeupport_ue561\\plugins\\indirectinstancing_plugin\\source\\indirectinstancing\\private\\exampleindirectinstancing\\exampleindirectinstancingvertexfactory.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

@@ -1,0 +1,8 @@
+{
+	"BuildId": "43139311",
+	"Modules": 
+	{
+		"IndirectInstancing": "UnrealEditor-IndirectInstancing.dll",
+		"ShadeupExamplePlugin": "UnrealEditor-ShadeupExamplePlugin.dll"
+	}
+}

@@ -1,0 +1,22 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\projects\\rnd\\shadeupport_ue561\\plugins\\indirectinstancing_plugin\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\indirectinstancing\\module.indirectinstancing.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\projects\\rnd\\shadeupport_ue561\\intermediate\\build\\win64\\x64\\shadeupport_ue561editor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "d:\\projects\\rnd\\shadeupport_ue561\\plugins\\indirectinstancing_plugin\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\indirectinstancing\\definitions.indirectinstancing.h",
+            "d:\\projects\\rnd\\shadeupport_ue561\\plugins\\indirectinstancing_plugin\\intermediate\\build\\win64\\unrealeditor\\inc\\indirectinstancing\\uht\\exampleindirectinstancingactor.gen.cpp",
+            "d:\\projects\\rnd\\shadeupport_ue561\\plugins\\indirectinstancing_plugin\\source\\indirectinstancing\\public\\exampleindirectinstancing\\exampleindirectinstancingactor.h",
+            "d:\\projects\\rnd\\shadeupport_ue561\\plugins\\indirectinstancing_plugin\\intermediate\\build\\win64\\unrealeditor\\inc\\indirectinstancing\\uht\\exampleindirectinstancingactor.generated.h",
+            "d:\\projects\\rnd\\shadeupport_ue561\\plugins\\indirectinstancing_plugin\\intermediate\\build\\win64\\unrealeditor\\inc\\indirectinstancing\\uht\\exampleindirectinstancingcomponent.gen.cpp",
+            "d:\\projects\\rnd\\shadeupport_ue561\\plugins\\indirectinstancing_plugin\\source\\indirectinstancing\\public\\exampleindirectinstancing\\exampleindirectinstancingcomponent.h",
+            "d:\\projects\\rnd\\shadeupport_ue561\\plugins\\indirectinstancing_plugin\\intermediate\\build\\win64\\unrealeditor\\inc\\indirectinstancing\\uht\\exampleindirectinstancingcomponent.generated.h",
+            "d:\\projects\\rnd\\shadeupport_ue561\\plugins\\indirectinstancing_plugin\\intermediate\\build\\win64\\unrealeditor\\inc\\indirectinstancing\\uht\\indirectinstancing.init.gen.cpp",
+            "d:\\projects\\rnd\\shadeupport_ue561\\plugins\\indirectinstancing_plugin\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\indirectinstancing\\permoduleinline.gen.cpp",
+            "d:\\unreal_engines\\ue_5.6\\engine\\source\\runtime\\core\\public\\hal\\permoduleinline.inl"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
